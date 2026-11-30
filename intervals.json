@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:36:13.182200",
+  "generated_at": "2026-11-30T12:22:59.947239",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -132,6 +132,27 @@
           "zone": 1,
           "training_load": 20.303385,
           "decoupling": 13.099335
+        }
+      ]
+    },
+    {
+      "activity_id": "i216477537",
+      "date": "2026-11-30",
+      "type": "VirtualRide",
+      "name": "P5W2 Z2\u8010\u529b\u9a91 60min \u5fc3\u7387125",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3244,
+          "avg_power": 119,
+          "max_power": 233,
+          "avg_hr": 122,
+          "max_hr": 141,
+          "avg_cadence": 86.048134,
+          "zone": 2,
+          "training_load": 22.775105,
+          "decoupling": 9.82633
         }
       ]
     }
