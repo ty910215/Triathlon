@@ -62,15 +62,15 @@
       "menstrual": "menstrual_phase and menstrual_phase_predicted are not on the 1-4 scale. Values: PERIOD, FOLLICULAR, OVULATION, LUTEAL, etc."
     },
     "quick_stats": {
-      "total_training_hours": 15.66,
-      "total_training_formatted": "15h39m",
-      "total_activities": 16,
-      "total_tss": 369
+      "total_training_hours": 16.41,
+      "total_training_formatted": "16h24m",
+      "total_activities": 17,
+      "total_tss": 382
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-14T00:10:34.464471",
+    "last_updated": "2026-12-14T14:14:40.637864",
     "data_range_days": 28,
     "extended_range_days": 28,
     "version": "3.112"
@@ -124,7 +124,7 @@
       },
       "acwr": {
         "status": "green",
-        "value": 0.81
+        "value": 0.92
       },
       "ri": {
         "status": "green",
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -4.7
+        "value": -6.5
       }
     },
     "signal_summary": {
@@ -163,8 +163,8 @@
   "summary": {
     "period_description": "Last 28 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 15.66,
-    "total_activities": 16,
+    "total_duration_decimal_hours": 16.41,
+    "total_activities": 17,
     "by_activity_type": {
       "Run": {
         "duration_decimal_hours": 0.97,
@@ -191,9 +191,9 @@
         }
       },
       "WeightTraining": {
-        "duration_decimal_hours": 11.13,
-        "count": 10,
-        "tss": 214,
+        "duration_decimal_hours": 11.87,
+        "count": 11,
+        "tss": 227,
         "distance_km": 0.0,
         "display": {
           "distance": {
@@ -207,10 +207,10 @@
   "current_status": {
     "fitness": {
       "ctl": 7.05,
-      "atl": 11.79,
-      "tsb": -4.74,
+      "atl": 13.52,
+      "tsb": -6.47,
       "ramp_rate": -0.53,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 185.3,
@@ -283,7 +283,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 138,
+      "steps": 7274,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -319,29 +319,29 @@
     "rhr_baseline_28d": 52.4,
     "latest_hrv": 42.0,
     "latest_rhr": 51,
-    "acwr": 0.81,
+    "acwr": 0.92,
     "acwr_interpretation": "optimal",
-    "monotony": 0.77,
-    "monotony_interpretation": "normal",
+    "monotony": 0.96,
+    "monotony_interpretation": "normal (primary sport 0.75, total 0.96 inflated by multi-sport)",
     "primary_sport": "strength",
-    "primary_sport_monotony": null,
-    "primary_sport_tss_7d": 44.0,
-    "effective_monotony": 0.77,
+    "primary_sport_monotony": 0.75,
+    "primary_sport_tss_7d": 57.0,
+    "effective_monotony": 0.75,
     "multi_sport_detected": true,
-    "strain": 58.0,
-    "stress_tolerance": 0.8,
-    "load_recovery_ratio": 0.7,
-    "tss_7d_total": 75.0,
-    "tss_28d_total": 369.0,
+    "strain": 84.0,
+    "stress_tolerance": 0.9,
+    "load_recovery_ratio": 0.8,
+    "tss_7d_total": 88.0,
+    "tss_28d_total": 382.0,
     "zone_distribution_7d": {
-      "z1_hours": 12.7,
+      "z1_hours": 13.45,
       "z2_hours": 2.05,
       "z3_hours": 0.85,
       "z4_plus_hours": 0.07,
-      "total_hours": 15.67,
+      "total_hours": 16.41,
       "zone_basis": "mixed"
     },
-    "grey_zone_percentage": 5.4,
+    "grey_zone_percentage": 5.2,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
     "quality_intensity_percentage": 0.4,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
@@ -350,22 +350,22 @@
     "hard_days_this_week": 0,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 53109,
+      "z1_seconds": 55790,
       "z2_seconds": 3065,
       "z3_seconds": 237,
-      "z1_pct": 94.1,
-      "z2_pct": 5.4,
+      "z1_pct": 94.4,
+      "z2_pct": 5.2,
       "z3_pct": 0.4,
       "polarization_index": null,
       "classification": "Base",
       "zone_basis": "mixed"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 39775,
+      "z1_seconds": 42456,
       "z2_seconds": 185,
       "z3_seconds": 120,
-      "z1_pct": 99.2,
-      "z2_pct": 0.5,
+      "z1_pct": 99.3,
+      "z2_pct": 0.4,
       "z3_pct": 0.3,
       "polarization_index": null,
       "classification": "Base",
@@ -373,22 +373,22 @@
       "sport": "strength"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 53109,
+      "z1_seconds": 55790,
       "z2_seconds": 3065,
       "z3_seconds": 237,
-      "z1_pct": 94.1,
-      "z2_pct": 5.4,
+      "z1_pct": 94.4,
+      "z2_pct": 5.2,
       "z3_pct": 0.4,
       "polarization_index": null,
       "classification": "Base",
       "zone_basis": "mixed"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 39775,
+      "z1_seconds": 42456,
       "z2_seconds": 185,
       "z3_seconds": 120,
-      "z1_pct": 99.2,
-      "z2_pct": 0.5,
+      "z1_pct": 99.3,
+      "z2_pct": 0.4,
       "z3_pct": 0.3,
       "polarization_index": null,
       "classification": "Base",
@@ -614,13 +614,12 @@
     },
     "consistency_index": 0.0,
     "consistency_details": {
-      "planned_days": 3,
+      "planned_days": 2,
       "completed_days": 4,
       "matched_days": 0,
       "planned_dates": [
         "2026-12-11",
-        "2026-12-13",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "completed_dates": [
         "2026-11-24",
@@ -632,7 +631,9 @@
     "phase_detection": {
       "phase": "Base",
       "confidence": "medium",
-      "reason_codes": [],
+      "reason_codes": [
+        "NO_PLANNED_WORKOUTS"
+      ],
       "basis": {
         "stream_1": {
           "ctl_slope": -0.35,
@@ -641,14 +642,14 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.61,
-          "hard_sessions_planned": 3,
+          "planned_tss_delta": null,
+          "hard_sessions_planned": 0,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 3,
+          "current_week_hard_days_total": 0,
           "race_proximity": null,
-          "next_week_load": 0.24,
-          "plan_coverage_current_week": 0.75,
-          "plan_coverage_next_week": 0.25
+          "next_week_load": null,
+          "plan_coverage_current_week": 0.0,
+          "plan_coverage_next_week": 0.0
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -659,7 +660,9 @@
       "dossier_agreement": null
     },
     "phase_detected": "Base",
-    "phase_triggers": [],
+    "phase_triggers": [
+      "NO_PLANNED_WORKOUTS"
+    ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
       "current_ftp": 214,
@@ -681,13 +684,13 @@
     "p_max": 488,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-14T00:10:34.463570",
+    "calculation_timestamp": "2026-12-14T14:14:40.636928",
     "data_quality": {
       "hrv_data_points": 22,
       "rhr_data_points": 28,
-      "activities_7d": 16,
-      "activities_28d": 16,
-      "planned_workouts_7d": 3,
+      "activities_7d": 17,
+      "activities_28d": 17,
+      "planned_workouts_7d": 2,
       "ftp_history_days": {
         "indoor": 221,
         "outdoor": 221
@@ -695,6 +698,66 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i222382985",
+      "date": "2026-12-14T07:42:22",
+      "type": "WeightTraining",
+      "name": "IntervalCoach - \u5168\u8eab\u529f\u80fd\u6027\u8bad\u7ec3",
+      "duration_hours": 0.74,
+      "distance_km": 0.0,
+      "tss": 13,
+      "intensity_factor": 41.796177,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": 100,
+      "max_hr": 139,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": 231,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 2673,
+          "z2_time": 8,
+          "z3_time": 0,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "i221937366",
       "date": "2026-12-13T09:15:59",
@@ -3019,7 +3082,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 138,
+      "steps": 7274,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3030,77 +3093,20 @@
       "readiness": null
     }
   ],
-  "planned_workouts": [
-    {
-      "id": 167159596,
-      "date": "2026-12-14",
-      "name": "IntervalCoach - \u5168\u8eab\u529f\u80fd\u6027\u8bad\u7ec3",
-      "type": "WORKOUT",
-      "sport_type": "WeightTraining",
-      "planned_tss": 20,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description": "\u5168\u8eab\u529f\u80fd\u6027\u8bad\u7ec3\n\n\u5747\u8861\u7684\u5168\u8eab\u8bad\u7ec3\uff0c\u5168\u9762\u63d0\u5347\u8fd0\u52a8\u8868\u73b0\n\n1. \u6df1\u8e72: 4 \u7ec4 \u00d7 12 \u6b21 (\u81ea\u91cd\u6216\u9ad8\u811a\u676f\u6df1\u8e72) [\u4f11\u606f: 60 sec]\n2. \u4fef\u5367\u6491: 4 \u7ec4 \u00d7 10-15 \u6b21 (\u5982\u9700\u8981\u53ef\u8dea\u59ff\u5b8c\u6210) [\u4f11\u606f: 45 sec]\n3. \u4fef\u8eab\u5212\u8239: 4 \u7ec4 \u00d7 12 \u6b21 \u53cc\u81c2\u540c\u65f6 (\u4f7f\u7528\u54d1\u94c3\u6216\u5f39\u529b\u5e26) [\u4f11\u606f: 45 sec]\n4. \u767b\u5c71\u8005: 4 \u7ec4 \u00d7 30 sec (\u5e73\u677f\u652f\u6491\u59ff\u52bf\uff0c\u4ea4\u66ff\u5c06\u819d\u76d6\u62c9\u5411\u80f8\u90e8) [\u4f11\u606f: 30 sec]\n5. \u5f13\u6b65: 4 \u7ec4 \u00d7 10 \u6b21 \u6bcf\u817f [\u4f11\u606f: 45 sec]\n6. \u80a9\u63a8: 4 \u7ec4 \u00d7 10 \u6b21 \u53cc\u81c2\u540c\u65f6 (\u4f7f\u7528\u8f7b\u54d1\u94c3) [\u4f11\u606f: 45 sec]\n\nBuild phase: increase weight, lower reps (6-10) for strength gains.\n\n[\u65f6\u957f: ~60 \u5206\u949f]\n[Exercises \u00b7 squat 4x12 rest 60 sec \u00b7 pushUps 4x10-15 rest 45 sec \u00b7 bentOverRow 4x12 rest 45 sec \u00b7 mountainClimbers 4x30 sec rest 30 sec \u00b7 lunges 4x10 side rest 45 sec \u00b7 shoulderPress 4x10 rest 45 sec]\n\n[Weekly Plan - Build \u00b7 type:full-body-functional \u00b7 v:1]"
-    },
-    {
-      "id": 168363794,
-      "date": "2026-12-16",
-      "name": "IntervalCoach - \u4e0a\u80a2\u4e0e\u80cc\u90e8",
-      "type": "WORKOUT",
-      "sport_type": "WeightTraining",
-      "planned_tss": 13,
-      "duration_hours": 0.67,
-      "duration_formatted": "40m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description": "\u4e0a\u80a2\u4e0e\u80cc\u90e8\n\n\u5f3a\u5316\u4e0a\u80cc\u3001\u80a9\u90e8\u548c\u8eaf\u5e72\uff0c\u6539\u5584\u9a91\u884c\u59ff\u6001\u548c\u8dd1\u6b65\u6446\u81c2\n\n1. \u5355\u81c2\u54d1\u94c3\u5212\u8239: 3 \u7ec4 \u00d7 8-10 \u6b21 \u6bcf\u4fa7 (\u4e00\u624b\u4e00\u819d\u6491\u5728\u51f3\u4e0a\uff0c\u5c06\u8098\u90e8\u62c9\u5411\u9acb\u90e8\uff0c\u8eab\u4f53\u4e0d\u8981\u626d\u8f6c) [\u4f11\u606f: 60 sec]\n2. \u4fef\u5367\u6491: 3 \u7ec4 \u00d7 8-12 \u6b21 (\u5982\u9700\u8981\u53ef\u8dea\u59ff\u5b8c\u6210) [\u4f11\u606f: 60 sec]\n3. \u5f39\u529b\u5e26\u9762\u62c9: 3 \u7ec4 \u00d7 12-15 \u6b21 \u53cc\u81c2\u540c\u65f6 (\u5f39\u529b\u5e26\u4e0e\u9762\u90e8\u540c\u9ad8\uff0c\u9ad8\u8098\u5411\u773c\u775b\u65b9\u5411\u62c9\uff0c\u5939\u7d27\u80a9\u80db\u9aa8) [\u4f11\u606f: 45 sec]\n4. \u5e15\u6d1b\u592b\u63a8\u4e3e: 3 \u7ec4 \u00d7 10 \u6b21 \u6bcf\u4fa7 (\u5f39\u529b\u5e26\u5728\u80f8\u90e8\u9ad8\u5ea6\uff0c\u63a8\u51fa\u5e76\u4fdd\u6301\uff0c\u62b5\u6297\u65cb\u8f6c) [\u4f11\u606f: 30 sec]\n5. \u519c\u592b\u884c\u8d70: 3 \u7ec4 \u00d7 40 sec (\u53cc\u624b\u5404\u6301\u91cd\u54d1\u94c3\u5782\u4e8e\u4f53\u4fa7\uff0c\u633a\u80f8\u884c\u8d70\uff0c\u80a9\u8180\u4e0b\u6c89\u540e\u6536) [\u4f11\u606f: 60 sec]\n6. \u4fef\u5367Y-T-W\u62ac\u4e3e: 2 \u7ec4 \u00d7 8 \u6b21 \u6bcf\u4e2a\u4f4d\u7f6e, \u53cc\u81c2\u540c\u65f6 (\u4fef\u5367\u4f4d\uff0c\u8f7b\u91cd\u91cf\u6216\u81ea\u91cd) [\u4f11\u606f: 30 sec]\n7. \u80cc\u90e8\u4f38\u5c55: 2 \u7ec4 \u00d7 12 \u6b21 (\u7f13\u6162\u63a7\u5236\uff0c\u8eab\u4f53\u6210\u4e00\u6761\u76f4\u7ebf\u65f6\u505c\u6b62) [\u4f11\u606f: 30 sec]\n8. \u5f00\u4e66\u5f0f\u65cb\u8f6c: 2 \u7ec4 \u00d7 8 \u6b21 \u6bcf\u4fa7 (\u4fa7\u5367\u5c48\u819d\uff0c\u6253\u5f00\u4e0a\u65b9\u624b\u81c2\uff0c\u773c\u775b\u8ddf\u968f\u624b\u81c2) [\u4f11\u606f: 15 sec]\n\nBuild phase: increase weight, lower reps (6-10) for strength gains.\n\n[\u65f6\u957f: ~40 \u5206\u949f]\n[Exercises \u00b7 singleArmRow 3x8-10 side rest 60 sec \u00b7 pushUps 3x8-12 rest 60 sec \u00b7 bandFacePull 3x12-15 rest 45 sec \u00b7 pallofPress 3x10 side rest 30 sec \u00b7 farmersCarry 3x40 sec rest 60 sec \u00b7 ytwRaises 2x8 rest 30 sec \u00b7 backExtension 2x12 rest 30 sec \u00b7 openBook 2x8 side rest 15 sec]\n\n[Weekly Plan - Build \u00b7 type:upper-body-endurance-athlete \u00b7 v:1]"
-    },
-    {
-      "id": 168361887,
-      "date": "2026-12-20",
-      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 23,
-      "duration_hours": 0.5,
-      "duration_formatted": "30m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description": "Warmup\n- 5m ramp 96-139w 85rpm\n\nMain Set\n- Endurance 85rpm 22m 139-161w 85rpm\n\nCooldown\n- 3m ramp 139-96w\n\n[Weekly Plan - Build \u00b7 type:endurance \u00b7 v:1]\n\n[Watts @ FTP 214]"
-    },
-    {
-      "id": 168361962,
-      "date": "2026-12-21",
-      "name": "IntervalCoach - \u9a91\u884c\u8005\u529b\u91cf",
-      "type": "WORKOUT",
-      "sport_type": "WeightTraining",
-      "planned_tss": 13,
-      "duration_hours": 0.67,
-      "duration_formatted": "40m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description": "\u9a91\u884c\u8005\u529b\u91cf\n\n\u817f\u90e8\u529b\u91cf\u548c\u6838\u5fc3\u7a33\u5b9a\u6027\u8bad\u7ec3\uff0c\u63d0\u5347\u9a91\u884c\u8868\u73b0\n\n1. \u6df1\u8e72: 4 \u7ec4 \u00d7 8-10 \u6b21 (\u5982\u6709\u6761\u4ef6\u4f7f\u7528\u5927\u91cd\u91cf\uff0c\u6ce8\u91cd\u7206\u53d1\u529b) [\u4f11\u606f: 90 sec]\n2. \u817f\u4e3e\uff08\u6216\u9760\u5899\u9759\u8e72\uff09: 3 \u7ec4 \u00d7 12 \u6b21 (or 3 x 45 sec) [\u4f11\u606f: 60 sec]\n3. \u7f57\u9a6c\u5c3c\u4e9a\u786c\u62c9: 3 \u7ec4 \u00d7 10 \u6b21 (\u6ce8\u91cd\u8158\u7ef3\u808c\u53d1\u529b) [\u4f11\u606f: 60 sec]\n4. \u5355\u817f\u817f\u4e3e\u6216\u5f13\u6b65: 3 \u7ec4 \u00d7 10 \u6b21 \u6bcf\u817f (\u6539\u5584\u5de6\u53f3\u4e0d\u5e73\u8861) [\u4f11\u606f: 45 sec]\n5. \u5e73\u677f\u652f\u6491: 3 \u7ec4 \u00d7 60 sec [\u4f11\u606f: 30 sec]\n6. \u80cc\u90e8\u4f38\u5c55: 3 \u7ec4 \u00d7 12 \u6b21 (\u63d0\u5347\u6c14\u52a8\u59ff\u52bf\u8010\u529b) [\u4f11\u606f: 30 sec]\n\nBase phase: use lighter weights, focus on form and higher reps (12-15).\n\n[\u65f6\u957f: ~40 \u5206\u949f]\n[Exercises \u00b7 squat 4x8-10 rest 90 sec \u00b7 legPress 3x12 rest 60 sec \u00b7 romanianDeadlift 3x10 rest 60 sec \u00b7 singleLegPress 3x10 side rest 45 sec \u00b7 plank 3x60 sec rest 30 sec \u00b7 backExtension 3x12 rest 30 sec]\n\n[Weekly Plan - Recovery \u00b7 type:cyclist-specific \u00b7 v:1]"
-    }
-  ],
+  "planned_workouts": [],
   "workout_summary_stats": {
-    "attempted": 1,
+    "attempted": 0,
     "success": 0,
     "patternA": 0,
     "patternB": 0,
-    "bail_no_workout_doc": 3,
-    "bail_no_match": 1
+    "bail_no_workout_doc": 0,
+    "bail_no_match": 0
   },
   "weekly_summary": {
-    "total_training_hours": 15.66,
-    "total_training_formatted": "15h39m",
-    "total_tss": 369,
-    "activities_count": 16,
+    "total_training_hours": 16.41,
+    "total_training_formatted": "16h24m",
+    "total_tss": 382,
+    "activities_count": 17,
     "avg_hrv": 39.9,
     "avg_resting_hr": 52.4
   },
