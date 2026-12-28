@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:17:28.125427",
+  "generated_at": "2026-12-28T03:08:11.465132",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -23,6 +23,27 @@
           "zone": 2,
           "training_load": 37.60727,
           "decoupling": 8.838008
+        }
+      ]
+    },
+    {
+      "activity_id": "i228676240",
+      "date": "2026-12-28",
+      "type": "VirtualRide",
+      "name": "\u5ba4\u5185\u9a91\u884c",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2731,
+          "avg_power": 115,
+          "max_power": 196,
+          "avg_hr": 144,
+          "max_hr": 162,
+          "avg_cadence": 88.8034,
+          "zone": 1,
+          "training_load": 23.626518,
+          "decoupling": 14.495171
         }
       ]
     }
